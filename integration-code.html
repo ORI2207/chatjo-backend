@@ -1,0 +1,46 @@
+<!-- 
+  ChatJo Widget Integration Code
+  
+  Fügen Sie diesen Code direkt vor dem schließenden </body> Tag 
+  auf Ihrer Website www.jochenkootz.de ein.
+-->
+
+<!-- ChatJo Widget Script -->
+<script src="https://[IHR-BACKEND-URL]/chatjo-widget.js"></script>
+<script>
+  // ChatJo Widget initialisieren
+  ChatJo.init({
+    // API-URL Ihres Backend-Servers
+    apiUrl: 'https://[IHR-BACKEND-URL]/api',
+    
+    // Primärfarbe (passend zu Ihrer Website)
+    primaryColor: '#667eea',
+    
+    // Position des Widgets (bottom-right, bottom-left, top-right, top-left)
+    position: 'bottom-right',
+    
+    // Willkommensnachricht
+    welcomeMessage: 'Hallo! 👋 Ich bin ChatJo, Dein digitaler Begleiter für berufliche Neuorientierung. Wie kann ich Dir heute helfen?',
+    
+    // Platzhalter im Eingabefeld
+    placeholder: 'Schreibe eine Nachricht...',
+    
+    // Titel des Chat-Fensters
+    title: 'ChatJo',
+    
+    // Untertitel des Chat-Fensters
+    subtitle: 'Dein Begleiter für berufliche Neuorientierung'
+  });
+</script>
+
+<!-- 
+  WICHTIG: 
+  Ersetzen Sie [IHR-BACKEND-URL] mit der tatsächlichen URL Ihres Backend-Servers.
+  
+  Beispiel:
+  - Wenn Sie das Backend auf Manus Deploy hosten: https://chatjo-api.manus.app
+  - Wenn Sie einen eigenen Server verwenden: https://api.jochenkootz.de
+  
+  Das Widget lädt automatisch und erscheint als Chat-Button in der unteren rechten Ecke.
+-->
+

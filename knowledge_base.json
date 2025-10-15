@@ -1,0 +1,222 @@
+{
+  "about": {
+    "name": "Prof. Dr. Jochen Kootz",
+    "title": "Research Partner & Job Change Coach",
+    "institution": "IU Internationale Hochschule Düsseldorf",
+    "location": "Niehler Damm 57, 50735 Köln, Deutschland",
+    "email": "jochen@jochenkootz.de",
+    "email_iu": "jochen.kootz@iu.org",
+    "website": "www.jochenkootz.de",
+    "motto": "#gerneDu",
+    "main_question": "Wie gelingt Veränderung?"
+  },
+  "services": {
+    "job_change_coaching": {
+      "title": "Job Change Coaching",
+      "description": "Methodisches und datengestütztes Coaching für Menschen in beruflicher Veränderung - gewollt oder ungewollt",
+      "target_group": "Menschen in beruflicher Veränderung oder Neuorientierung",
+      "experience": "15 Jahre Erfahrung in der Personalauswahl - von Fachkräften bis zu Geschäftsführern",
+      "research_topics": [
+        "Future Skills und digitale Kompetenz",
+        "Kompetenzanforderungen",
+        "Eignungsdiagnostik",
+        "Digital Candidate Experience",
+        "Werte- und Kompetenzbasierte Job Interviews",
+        "KI in der Personalauswahl"
+      ],
+      "qualifications": [
+        "Coaching-Ausbildung am Boris Grundl Institut",
+        "Masterausbildung in motivorientierter Diagnostik (ID37)"
+      ],
+      "offerings": [
+        "Strategische und methodische Vorbereitung auf Karriereschritt",
+        "Erkennung innerer Antreiber",
+        "Gezielte Vorbereitung auf Jobinterviews",
+        "Onboarding-Planung"
+      ],
+      "mission": "Coachees befähigen, nicht nur wirksame Antworten zu geben, sondern die richtigen Fragen zu stellen, um eine fundierte Entscheidung bezüglich Job, Führungskraft, Team und Unternehmenskultur zu treffen"
+    },
+    "research_partner": {
+      "title": "People & Culture Research Partner",
+      "description": "Research-Arbeit und Publikationen für Unternehmenskultur, in der Menschen wachsen",
+      "target_group": "HR-Teams schnellwachsender SME sowie Unternehmen in digitalen Transformationsprojekten",
+      "offerings": [
+        "Workshops und Vorträge mit handlungsorientierten Impulsen",
+        "Findung und Implementierung sinnvoller digitaler Lösungen",
+        "Kulturanalysen",
+        "Strategie-Workshops"
+      ],
+      "topics": {
+        "talent_acquisition": {
+          "title": "Talentakquisition und -bindung, (digital) Candidate Experience",
+          "services": [
+            "Unterstützung bei der Gewinnung von Führungskräften und Experts durch Netzwerk",
+            "Begleitung bei der Implementierung von kompetenz- und potenzialorientierter Auswahlmethoden",
+            "Interviewer-Trainings",
+            "Verbesserung der Candidate Experience entlang der Candidate Journey",
+            "Erarbeitung individueller Onboarding-Konzepte",
+            "Entwicklung langfristiger Bindungsstrategie"
+          ]
+        },
+        "culture_development": {
+          "title": "Kulturentwicklung und Etablierung einer Lernkultur",
+          "services": [
+            "Förderung von Werteorientierung und psychologischer Sicherheit",
+            "Etablierung zukunftsfähiger Formate für Mitarbeitenden-Beteiligung (Partizipation)",
+            "Durchführung von Kulturanalysen und Workshops",
+            "Erarbeitung von Trainingskonzepten, Culture & Value-Workshops",
+            "Förderung einer Lernkultur für technologische Neuerungen und organisationale Dynamiken"
+          ]
+        },
+        "change_management": {
+          "title": "Change Management - Technologie Implementierung - Partizipation & Mitgestaltung",
+          "services": [
+            "Begleitung der HR Teams bei (digitalen) Transformationsprojekten",
+            "Auswahl und Implementierung sinnvoller Tech-Tools",
+            "Unterstützung bei Betriebsvereinbarungen und Labour Relations Strategie",
+            "Erarbeitung und Etablierung einer Kommunikationsstrategie bei Veränderungen",
+            "Konzeption von Mitgestaltungsformaten und Change-Workshops"
+          ]
+        },
+        "strategy_consulting": {
+          "title": "Strategieberatung & Erfolgsmessung",
+          "services": [
+            "Integration von People-Strategien und sinnvoller KPIs in Unternehmensziele",
+            "Entwicklung zukunftsorientierter Ansätze entlang des Mitarbeiterlebenszyklus",
+            "Auswahl und Implementierung von Datenerhebungsverfahren (Net Promotor Score, Pulse Surveys, Engagement Index)"
+          ]
+        }
+      }
+    },
+    "thesis_supervision": {
+      "title": "Betreuung von Bachelor & Masterarbeiten",
+      "description": "Betreuung und Begutachtung von Abschlussarbeiten",
+      "target_group": "Studierende der IU Internationale Hochschule und externe Studierende",
+      "offerings": [
+        "Betreuung von Bachelor- und Masterarbeiten",
+        "MBA Capstone Projekte",
+        "Externe Gutachten an anderen Hochschulen",
+        "Gutachter in Berufungskommissionen"
+      ],
+      "study_programs": [
+        "IU duales Studium",
+        "IU berufsbegleitendes Fernstudium"
+      ],
+      "contact_info": "Online-Termin buchbar oder E-Mail an jochen.kootz@iu.org"
+    },
+    "teaching": {
+      "title": "Hochschullehre",
+      "description": "Lehrtätigkeit an der IU Internationale Hochschule",
+      "institution": "IU Internationale Hochschule"
+    }
+  },
+  "publications": {
+    "books": [
+      {
+        "title": "Wettbewerbsvorteil Mitarbeiterbindung. Erfolgreich mit wirksamer Führung",
+        "authors": "Blum, P., Gottschlich, T., Kootz, J.",
+        "year": 2025,
+        "publisher": "Haufe Verlag",
+        "note": "Kostenfreies Whitepaper 'People Retention' verfügbar"
+      },
+      {
+        "title": "Crashkurs People, Culture & Change",
+        "authors": "Kootz, J., Laick, S.",
+        "year": 2026,
+        "publisher": "Haufe Verlag",
+        "status": "In Arbeit - Erscheint August 2026",
+        "description": "Modernes Lehr- und Praxisbuch für Studierende, Quereinsteigende und angehende Führungskräfte"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Digital Candidate Experience",
+        "authors": "Kootz, J., Meißner, M.",
+        "year": 2025,
+        "book": "Social Media und KI für Recruiting und Employer Branding",
+        "editor": "Laick, S.",
+        "publisher": "Haufe Verlag"
+      }
+    ],
+    "whitepapers": [
+      {
+        "title": "People Retention / Bindung",
+        "description": "Konkrete Maßnahmen damit teure Hirings auch bleiben sollen",
+        "availability": "Kostenfrei verfügbar"
+      },
+      {
+        "title": "Der Experience Management Kompass",
+        "type": "Meta-Analyse",
+        "description": "Gestaltung positiver Erfahrungen von Bewerbenden, Kandidaten und Mitarbeitenden entlang aller relevanten Phasen der People Journey",
+        "sources": "Über 200 Veröffentlichungen",
+        "topics": [
+          "Candidate Experience",
+          "Onboarding Experience",
+          "People Experience",
+          "People Journey",
+          "Candidate Journey",
+          "Mapping",
+          "KI",
+          "Social Media"
+        ],
+        "availability": "Kostenfrei zum Download"
+      }
+    ]
+  },
+  "contact": {
+    "appointment_booking": {
+      "platform": "Calendly",
+      "availability": "Jeden Montag zwischen 17:30 und 19:30 Uhr",
+      "type": "Unverbindlicher Beratungstermin"
+    },
+    "ms_teams": {
+      "available": true,
+      "note": "E-Mail mit Verfügbarkeit senden für Einladung"
+    },
+    "email": {
+      "primary": "jochen@jochenkootz.de",
+      "iu": "jochen.kootz@iu.org",
+      "info": "info@jochenkootz.de"
+    },
+    "address": {
+      "street": "Niehler Damm 57",
+      "city": "50735 Köln",
+      "country": "Deutschland"
+    }
+  },
+  "faq": [
+    {
+      "question": "Für wen ist das Job Change Coaching geeignet?",
+      "answer": "Das Coaching richtet sich an Menschen in beruflicher Veränderung oder Neuorientierung - sei es gewollt oder ungewollt. Es kombiniert 15 Jahre Erfahrung in der Personalauswahl mit aktueller Forschung zu Future Skills, digitaler Kompetenz und KI in der Personalauswahl."
+    },
+    {
+      "question": "Was macht das Coaching besonders?",
+      "answer": "Das Coaching ist methodisch und datengestützt. Es kombiniert praktische Expertise mit fundierter Ausbildung (Boris Grundl Institut, ID37 motivorientierte Diagnostik) und aktueller Forschung. Der Fokus liegt darauf, die richtigen Fragen zu stellen, um fundierte Entscheidungen zu treffen."
+    },
+    {
+      "question": "Wie kann ich einen Termin vereinbaren?",
+      "answer": "Du kannst direkt einen unverbindlichen Beratungstermin über Calendly buchen - jeden Montag zwischen 17:30 und 19:30 Uhr. Alternativ kannst Du eine E-Mail an jochen@jochenkootz.de senden mit Deiner Verfügbarkeit für einen MS Teams Call."
+    },
+    {
+      "question": "Welche Research-Themen werden angeboten?",
+      "answer": "Die Research-Arbeit konzentriert sich auf vier Hauptbereiche: 1) Talentakquisition und -bindung inkl. Digital Candidate Experience, 2) Kulturentwicklung und Lernkultur, 3) Change Management und Technologie-Implementierung, 4) Strategieberatung und Erfolgsmessung."
+    },
+    {
+      "question": "Kann ich eine Abschlussarbeit betreuen lassen?",
+      "answer": "Ja, Prof. Kootz betreut Bachelor- und Masterarbeiten sowie MBA Capstone Projekte für Studierende der IU (duales Studium und berufsbegleitendes Fernstudium). Er übernimmt auch externe Gutachten an anderen Hochschulen. Kontakt über jochen.kootz@iu.org oder Online-Terminbuchung."
+    },
+    {
+      "question": "Welche Publikationen sind verfügbar?",
+      "answer": "Es gibt mehrere Publikationen: Das Fachbuch 'Wettbewerbsvorteil Mitarbeiterbindung' (2025, Haufe Verlag) mit kostenfreiem Whitepaper, die Meta-Analyse 'Der Experience Management Kompass' (kostenfrei, über 200 Quellen), und das kommende Buch 'Crashkurs People, Culture & Change' (erscheint August 2026)."
+    },
+    {
+      "question": "Was kostet das Coaching?",
+      "answer": "Für konkrete Preisinformationen empfehle ich, direkt Kontakt aufzunehmen. Du kannst einen unverbindlichen Beratungstermin buchen, um Details zu besprechen. Kontakt: jochen@jochenkootz.de oder über die Online-Terminbuchung."
+    },
+    {
+      "question": "Wie läuft das Online-Coaching ab?",
+      "answer": "Das Coaching findet online statt, primär über MS Teams. Es ist methodisch und datengestützt und bereitet Dich gezielt auf Jobinterviews vor, hilft bei der Erkennung Deiner inneren Antreiber und unterstützt bei der Onboarding-Planung."
+    }
+  ]
+}
+
